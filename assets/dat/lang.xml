@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<stringresources>
+  <languages>
+    <language>en</language>
+    <language>sk</language>
+    <language>es</language>
+    <language>cz</language>
+    <language>de</language>
+    <language>it</language>
+    <language>fr</language>
+    <language>ru</language>
+    <language>pt</language>
+    <language>tr</language>
+  </languages>
+  <strings>
+    <string id="1" index="0">
+      <en>en</en>
+      <sk>sk</sk>
+      <es>es</es>
+      <cz>cz</cz>
+      <de>de</de>
+      <it>it</it>
+      <fr>fr</fr>
+      <ru>ru</ru>
+      <pt>pt</pt>
+      <tr>tr</tr>
+    </string>
+    <string id="INSTRUCTIONS PC" index="1">
+      <en>Keyboard:\n\nServe:\nPosition the serve with arrow keys. Serve with spacebar.\n\nReturn:\nAim the return with arrow keys and their combinations.</en>
+      <de>Tastatur:\n\nAufschlag:\nPositioniere den Aufschlag mit den Pfeiltasten. Schlage mit der Leertaste auf.\n\nRückschlag:\nZiele den Rückschlag mit den Pfeiltasten und ihren Kombinationen.</de>
+      <es>Teclado:\n\nSaque:\nDirige el saque con las teclas de dirección. Para sacar, pulsa la barra espaciadora.\n\nDevolución:\nDevuelve la pelota dirigiéndola con las teclas de dirección y sus combinaciones.</es>
+      <fr>Clavier:\n\nService:\nPositionnez le service avec les touches des flèches. Servez avec la barre d’espace.\n\nRenvoi:\nVisez le renvoi avec les touches des flèches et leurs combinaisons.</fr>
+      <it>Tastiera:\n\nServizio:\nPosiziona il servizio con i tasti freccia. Servi con la barra spaziatrice.\n\nRinvio:\nPunta il rinvio con i tasti freccia e le loro combinazioni.</it>
+      <pt>Teclado:\n\nSaque:\nDirecione o saque com as teclas direcionais. Para sacar, pressione a barra de espaço.\n\nRetorno:\nAponte o retorno com as teclas direcionais e suas combinações.</pt>
+      <ru>Клавиатура:\n\nПодача:\nВыполните подачу с помощью клавиш со стрелками. Подать с помощью пробела.\n\nПрием:\nЦель отбить с помощью клавиш со стрелками и их комбинациями.</ru>
+      <tr/>
+    </string>
+    <string id="PAUSE" index="2">
+      <en>PAUSE</en>
+      <de>ANHALTEN</de>
+      <es>PAUSA</es>
+      <fr>PAUSE</fr>
+      <it>PAUSA</it>
+      <pt>PAUSA</pt>
+      <ru>ПАУЗА</ru>
+      <tr>DURAKLAT</tr>
+    </string>
+    <string id="CAREER" index="3">
+      <en>CAREER</en>
+      <de>KARRIERE</de>
+      <es>CARRERA</es>
+      <fr>CARRIÈRE</fr>
+      <it>CARRIERA</it>
+      <pt>CARREIRA</pt>
+      <ru>КАРЬЕРА</ru>
+      <tr/>
+    </string>
+    <string id="QUICK MATCH" index="4">
+      <en>QUICK MATCH</en>
+      <de>SCHNELLE PARTIE</de>
+      <es>PARTIDA RÁPIDA</es>
+      <fr>MATCH RAPIDE</fr>
+      <it>PARTITA RAPIDA</it>
+      <pt>PARTIDA RÁPIDA</pt>
+      <ru>БЫСТРЫЙ МАТЧ</ru>
+      <tr/>
+    </string>
+    <string id="UPGRADES" index="5">
+      <en>UPGRADES</en>
+      <de>UPGRADES</de>
+      <es>ACTUALIZACIONES</es>
+      <fr>MISES À JOUR</fr>
+      <it>AGGIORNAMENTI</it>
+      <pt>ATUALIZAÇÕES</pt>
+      <ru>ОБНОВЛЕНИЯ</ru>
+      <tr/>
+    </string>
+    <string id="SETTINGS" index="6">
+      <en>SETTINGS</en>
+      <de>EINSTELLUNGEN</de>
+      <es>AJUSTES</es>
+      <fr>PARAMÈTRES</fr>
+      <it>IMPOSTAZIONI</it>
+      <pt>CONFIGURAÇÕES</pt>
+      <ru>НАСТРОЙКИ</ru>
+      <tr/>
+    </string>
+    <string id="AUSTRALIA" index="6">
+      <en>AUSTRALIA</en>
+      <de>AUSTRALIEN</de>
+      <es>AUSTRALIA</es>
+      <fr>AUSTRALIE</fr>
+      <it>AUSTRALIA</it>
+      <pt>AUSTRÁLIA</pt>
+      <ru>АВСТРАЛИЯ</ru>
+      <tr/>
+    </string>
+    <string id="FRANCE" index="7">
+      <en>FRANCE</en>
+      <de>FRANKREICH</de>
+      <es>FRANCIA</es>
+      <fr>FRANCE</fr>
+      <it>FRANCIA</it>
+      <pt>FRANÇA</pt>
+      <ru>ФРАНЦИЯ</ru>
+      <tr/>
+    </string>
+    <string id="GREAT BRITAIN" index="8">
+      <en>GREAT BRITAIN</en>
+      <de>GROSSBRITANNIEN</de>
+      <es>GRAN BRETAÑA</es>
+      <fr>GRANDE BRETAGNE</fr>
+      <it>GRÃ-BRETANHA</it>
+      <pt>GRAN BRETAGNA</pt>
+      <ru>ВЕЛИКОБРИТАНИЯ</ru>
+      <tr/>
+    </string>
+    <string id="UNITED STATES" index="9">
+      <en>UNITED STATES</en>
+      <de>VEREINIGTE STAATEN</de>
+      <es>ESTADOS UNIDOS</es>
+      <fr>ÉTATS-UNIS</fr>
+      <it>STATI UNITI</it>
+      <pt>ESTADOS UNIDOS</pt>
+      <ru>США</ru>
+      <tr/>
+    </string>
+    <string id="GAMES WON" index="10">
+      <en>GAMES WON</en>
+      <de>GEWONNENE SPIELE</de>
+      <es>JUEGOS GANADOS</es>
+      <fr>MATCHES GAGNÉS</fr>
+      <it>PARTITE VINTE</it>
+      <pt>JOGOS VENCIDOS</pt>
+      <ru>ИГР ВЫИГРАНО</ru>
+      <tr/>
+    </string>
+    <string id="NEXT" index="11">
+      <en>NEXT</en>
+      <de>WEITER</de>
+      <es>SIGUIENTE</es>
+      <fr>SUIVANT</fr>
+      <it>AVANTI</it>
+      <pt>AVANÇAR</pt>
+      <ru>ДАЛЬШЕ</ru>
+      <tr/>
+    </string>
+    <string id="OPPONENT" index="12">
+      <en>OPPONENT</en>
+      <de>GEGNER</de>
+      <es>ADVERSARIO</es>
+      <fr>ADVERSAIRE</fr>
+      <it>AVVERSARIO</it>
+      <pt>OPONENTE</pt>
+      <ru>ПРОТИВНИК</ru>
+      <tr/>
+    </string>
+    <string id="SURFACE" index="13">
+      <en>SURFACE</en>
+      <de>OBERFLÄCHE</de>
+      <es>SUPERFICIE</es>
+      <fr>SURFACE</fr>
+      <it>SUPERFICIE</it>
+      <pt>SUPERFÍCIE</pt>
+      <ru>ПОКРЫТИЕ</ru>
+      <tr/>
+    </string>
+    <string id="DIFFICULTY" index="14">
+      <en>DIFFICULTY</en>
+      <de>SCHWIERIGKEIT</de>
+      <es>NIVEL DE DIFICULTAD</es>
+      <fr>DIFFICULTÉ</fr>
+      <it>DIFFICOLTÀ</it>
+      <pt>DIFICULDADE</pt>
+      <ru>СЛОЖНОСТЬ</ru>
+      <tr/>
+    </string>
+    <string id="EASY" index="15">
+      <en>EASY</en>
+      <de>EINFACH</de>
+      <es>FACIL</es>
+      <fr>FACILE</fr>
+      <it>FACILE</it>
+      <pt>FÁCIL</pt>
+      <ru>ЛЕГКАЯ</ru>
+      <tr/>
+    </string>
+    <string id="MEDIUM" index="16">
+      <en>MEDIUM</en>
+      <de>MEDIUM</de>
+      <es>NORMAL</es>
+      <fr>NORMALE</fr>
+      <it>INTERMEDIA</it>
+      <pt>NORMAL</pt>
+      <ru>СРЕДНЯЯ</ru>
+      <tr/>
+    </string>
+    <string id="HARD" index="17">
+      <en>HARD</en>
+      <de>HART</de>
+      <es>DIFICIL</es>
+      <fr>DIFFICILE</fr>
+      <it>DIFFICILE</it>
+      <pt>DIFÍCIL</pt>
+      <ru>СЛОЖНАЯ</ru>
+      <tr/>
+    </string>
+    <string id="GAMES BO" index="18">
+      <en>GAMES (best of)</en>
+      <de>SPIELE (Gesamt)</de>
+      <es>JUEGOS (mejor de)</es>
+      <fr>PARTIES (meilleurs)</fr>
+      <it>PARTITE (il meglio di)</it>
+      <pt>JOGOS (melhor de)</pt>
+      <ru>ИГР (лучший из)</ru>
+      <tr/>
+    </string>
+    <string id="SETS BO" index="19">
+      <en>SETS (best of)</en>
+      <de>SÄTZE (Gesamt)</de>
+      <es>SETS (mejor de)</es>
+      <fr>SETS (meilleurs)</fr>
+      <it>SET (il meglio di)</it>
+      <pt>SETS (melhor de)</pt>
+      <ru>СЕТОВ (лучший из)</ru>
+      <tr/>
+    </string>
+    <string id="REWARD" index="20">
+      <en>REWARD</en>
+      <de>Belohnung</de>
+      <es>Récompense</es>
+      <fr>Récompense</fr>
+      <it>Ricompensa</it>
+      <pt>Recompensa</pt>
+      <ru>Награда</ru>
+      <tr/>
+    </string>
+    <string id="ACCURACY" index="21">
+      <en>ACCURACY</en>
+      <de>GENAUIGKEIT</de>
+      <es>PRECISIÓN</es>
+      <fr>PRÉCISION</fr>
+      <it>PRECISÃO</it>
+      <pt>PRECISIONE</pt>
+      <ru>МЕТКОСТЬ</ru>
+      <tr/>
+    </string>
+    <string id="POWER" index="22">
+      <en>POWER</en>
+      <de>LEISTUNG</de>
+      <es>POTENCIA</es>
+      <fr>PUISSANCE</fr>
+      <it>POTENZA</it>
+      <pt>POTÊNCIA</pt>
+      <ru>СИЛА</ru>
+      <tr/>
+    </string>
+    <string id="SPEED" index="23">
+      <en>SPEED</en>
+      <de>SCHNELLIGKEIT</de>
+      <es>VELOCIDAD</es>
+      <fr>VITESSE</fr>
+      <it>VELOCITÀ</it>
+      <pt>VELOCIDADE</pt>
+      <ru>СКОРОСТЬ</ru>
+      <tr/>
+    </string>
+    <string id="REACTION" index="24">
+      <en>REACTION</en>
+      <de>REAKTION</de>
+      <es>REACCIÓN</es>
+      <fr>RÉACTION</fr>
+      <it>REAZIONE</it>
+      <pt>REAÇÃO</pt>
+      <ru>РЕАКЦИЯ</ru>
+      <tr/>
+    </string>
+    <string id="GAMES BO CAREER" index="25">
+      <en>GAMES (best of) - CAREER</en>
+      <de>SPIELE (Gesamt) - KARRIERE</de>
+      <es>JUEGOS (mejor de) - CARRERA</es>
+      <fr>PARTIES (meilleurs) - CARRIÈRE</fr>
+      <it>PARTITE (il meglio di) - CARRIERA</it>
+      <pt>JOGOS (melhor de) - CARREIRA</pt>
+      <ru>ИГР (лучший из) - КАРЬЕРА</ru>
+      <tr/>
+    </string>
+    <string id="SETS BO CAREER" index="26">
+      <en>SETS (best of) - CAREER</en>
+      <de>SÄTZE (Gesamt) - KARRIERE</de>
+      <es>SETS (mejor de) - CARRERA</es>
+      <fr>SETS (meilleurs) - CARRIÈRE</fr>
+      <it>SET (il meglio di) - CARRIERA</it>
+      <pt>SETS (melhor de) - CARREIRA</pt>
+      <ru>СЕТОВ (лучший из) - КАРЬЕРА</ru>
+      <tr/>
+    </string>
+    <string id="INSTRUCTIONS" index="27">
+      <en>INSTRUCTIONS</en>
+      <de>ANLEITUNG</de>
+      <es>INSTRUCCIONES</es>
+      <fr>INSTRUCTIONS</fr>
+      <it>ISTRUZIONI</it>
+      <pt>INSTRUÇÕES</pt>
+      <ru>ИНСТРУКЦИИ</ru>
+      <tr/>
+    </string>
+    <string id="RESET ALL PROGRESS" index="28">
+      <en>RESET ALL PROGRESS</en>
+      <de>SETZEN SIE ALLE FORTSCHRITTE ZURÜCK</de>
+      <es>RESTABLECER TODO EL PROGRESO</es>
+      <fr>RÉINITIALISER TOUS LES PROGRÈS</fr>
+      <it>RIPRISTINA TUTTI I PROGRESSI</it>
+      <pt>REDEFINIR TODO O PROGRESSO</pt>
+      <ru>СБРОСИТЬ ВЕСЬ ПРОГРЕСС</ru>
+      <tr/>
+    </string>
+    <string id="RESUME" index="29">
+      <en>RESUME</en>
+      <de>FORTSETZEN</de>
+      <es>CONTINUAR</es>
+      <fr>REPRENDRE</fr>
+      <it>RIPRENDI</it>
+      <pt>RETOMAR</pt>
+      <ru>ПРОДОЛЖИТЬ</ru>
+      <tr/>
+    </string>
+    <string id="RETRY" index="30">
+      <en>RETRY</en>
+      <de>ERNEUT\nVERSUCHEN</de>
+      <es>REINTENTAR</es>
+      <fr>RÉESSAYER</fr>
+      <it>RIPROVA</it>
+      <pt>TENTAR\nNOVAMENTE</pt>
+      <ru>ПОВТОРИТЬ</ru>
+      <tr/>
+    </string>
+    <string id="FORFEIT" index="31">
+      <en>FORFEIT</en>
+      <de>AUFGEBEN</de>
+      <es>RETIRARSE</es>
+      <fr>FORFAIT</fr>
+      <it>RITIRATA</it>
+      <pt>PERDER</pt>
+      <ru>ОСТАВИТЬ</ru>
+      <tr/>
+    </string>
+    <string id="CLAIM" index="32">
+      <en>CLAIM</en>
+      <de>ABHOLEN</de>
+      <es>SOLICITAR</es>
+      <fr>RÉCUPÉRER</fr>
+      <it>RICHIEDI</it>
+      <pt>PEGUE</pt>
+      <ru>ПОЛУЧИТЬ</ru>
+      <tr/>
+    </string>
+    <string id="MAIN MENU" index="33">
+      <en>MAIN MENU</en>
+      <de>HAUPTMENÜ</de>
+      <es>LISTA PRINCIPAL</es>
+      <fr>MENU PRINCIPAL</fr>
+      <it>MENÙ PRINCIPALE</it>
+      <pt>MENU PRINCIPAL</pt>
+      <ru>ГЛАВНОЕ МЕНЮ</ru>
+      <tr/>
+    </string>
+    <string id="SETS" index="34">
+      <en>SETS</en>
+      <de>SÄTZE</de>
+      <es>SETS</es>
+      <fr>SETS</fr>
+      <it>SET</it>
+      <pt>SETS</pt>
+      <ru>СЕТОВ</ru>
+      <tr/>
+    </string>
+    <string id="MATCH WON" index="35">
+      <en>MATCH WON</en>
+      <de>PARTIE GEWONNEN</de>
+      <es>PARTIDO GANADO</es>
+      <fr>MATCH GAGNÉ</fr>
+      <it>MATCH VINTO</it>
+      <pt>PARTIDA VENCIDA</pt>
+      <ru>МАТЧ ВЫИГРАН</ru>
+      <tr/>
+    </string>
+    <string id="MATCH LOST" index="36">
+      <en>MATCH LOST</en>
+      <de>PARTIE VERLOREN</de>
+      <es>PARTIDO PERDIDO</es>
+      <fr>MATCH PERDU</fr>
+      <it>MATCH PERSO</it>
+      <pt>PARTIDA PERDIDA</pt>
+      <ru>МАТЧ ПРОИГРАН</ru>
+      <tr/>
+    </string>
+    <string id="MAX" index="37">
+      <en>MAX</en>
+      <de>MAX</de>
+      <es>MAX</es>
+      <fr>MAX</fr>
+      <it>MAX</it>
+      <pt>MÁX</pt>
+      <ru>МАК</ru>
+      <tr/>
+    </string>
+    <string id="OUT" index="38">
+      <en>OUT</en>
+      <de>AUS</de>
+      <es>FUERA</es>
+      <fr>DEHORS</fr>
+      <it>FUORI</it>
+      <pt>FORA</pt>
+      <ru>ЗА</ru>
+      <tr/>
+    </string>
+    <string id="FAULT" index="39">
+      <en>FAULT</en>
+      <de>FEHLER</de>
+      <es>FALTA</es>
+      <fr>FAUTE</fr>
+      <it>FALLO</it>
+      <pt>FALTA</pt>
+      <ru>ОШИБКА</ru>
+      <tr/>
+    </string>
+    <string id="YOU" index="40">
+      <en>YOU</en>
+      <de>DU</de>
+      <es>TÚ</es>
+      <fr>VOUS</fr>
+      <it>VOI</it>
+      <pt>VOCÊ</pt>
+      <ru>ВЫ</ru>
+      <tr/>
+    </string>
+    <string id="INSTRUCTIONS MOBILE" index="41">
+      <en>Touch screen:\n\nServe:\nTap the opponents court to serve.\n\nReturn:\nSwipe in a direction to return accordingly.</en>
+      <de>Touchscreen:\n\nAufschlag:\nTippe die gegnerische Feldhälfte an, um aufzuschlagen.\n\nRückschlag:\nWische in eine Richtung, um den Ball dorthin zurückzuschlagen.</de>
+      <es>Pantalla táctil:\n\nSaque:\nToca el campo del rival para sacar.\n\nDevolución:\nDesliza hacia la dirección en que quieras dirigir la pelota.</es>
+      <fr>Écran tactile:\n\nService:\nTouchez le court des adversaires pour servir.\n\nRenvoi:\nBalayez l’écran dans une direction pour renvoyer la balle.</fr>
+      <it>Touch screen:\n\nServizio:\nTocca il campo dell'avversario per servire.\n\nRinvio:\nScorri in una direzione per effettuare un rinvio.</it>
+      <pt>Ecrã tátil:\n\nSaque:\nToque no campo do adversário para sacar.\n\nRetorno:\nDeslize na direção em que deseja direcionar a bola.</pt>
+      <ru>Сенсорный экран:\n\nПодача:\nНажмите на сторону противника, чтобы выполнить подачу.\n\nПрием:\nПроведите в направлении, чтобы отбить подачу.</ru>
+      <tr/>
+    </string>
+    <string id="ARE YOU SURE" index="42">
+      <en>ARE YOU SURE?</en>
+      <de>BIST DU SICHER?</de>
+      <es>¿SEGURO?</es>
+      <fr>VOUS ÊTES SÛR?</fr>
+      <it>CONFERMI?</it>
+      <pt>TEM CERTEZA?</pt>
+      <ru>УВЕРЕНЫ ЛИ ВЫ?</ru>
+      <tr/>
+    </string>
+    <string id="YES" index="43">
+      <en>YES</en>
+      <de>JA</de>
+      <es>SI</es>
+      <fr>OUI</fr>
+      <it>SÌ</it>
+      <pt>SIM</pt>
+      <ru>ДА</ru>
+      <tr/>
+    </string>
+    <string id="NO" index="44">
+      <en>NO</en>
+      <de>NEIN</de>
+      <es>NO</es>
+      <fr>NON</fr>
+      <it>NO</it>
+      <pt>NÃO</pt>
+      <ru>НЕТ</ru>
+      <tr/>
+    </string>
+    <string id="TUTORIAL" index="45">
+      <en>TUTORIAL</en>
+      <de>TUTORIAL</de>
+      <es>TUTORIAL</es>
+      <fr>TUTORIEL</fr>
+      <it>TUTORIAL</it>
+      <pt>TUTORIAL</pt>
+      <ru>РУКОВОДСТВО</ru>
+      <tr/>
+    </string>
+    <string id="SERVE_SWIPE" index="46">
+      <en>Tap the selected area to position the serve</en>
+      <de>Tippe auf den gewünschten Bereich, um den Aufschlag zu positionieren</de>
+      <es>Toca el área seleccionada para dirigir el saque</es>
+      <fr>Touchez la zone sélectionnée pour positionner le service</fr>
+      <it>Tocca l'area selezionata per posizionare il servizio</it>
+      <pt>Toque na área selecionada para direcionar o saque</pt>
+      <ru>Нажмите на выбранную область, чтобы выполнить подачу</ru>
+      <tr/>
+    </string>
+    <string id="SERVE_ARROWS" index="47">
+      <en>Use arrow keys to move the serve position indicator...</en>
+      <de>Verwende die Pfeiltasten, um die Aufschlagpositions-Anzeige zu verschieben...</de>
+      <es>Usa las teclas de dirección para mover el indicador de posición del saque...</es>
+      <fr>Utilisez les flèches directionnelles pour déplacer l'indicateur de position de service...</fr>
+      <it>Usa i tasti freccia per spostare l'indicatore della posizione del servizio...</it>
+      <pt>Use as teclas direcionais para mover o indicador de posição de saque...</pt>
+      <ru>Используйте клавиши со стрелками для перемещения индикатора положения подачи...</ru>
+      <tr/>
+    </string>
+    <string id="SERVE_SPACEBAR" index="48">
+      <en>...and press spacebar to serve</en>
+      <de>...und schlage mit der Leertaste auf</de>
+      <es>...pulsa la barra espaciadora para sacar</es>
+      <fr>...et appuyez sur la barre d'espace pour servir</fr>
+      <it>...e premi la barra spaziatrice per effettuare il servizio</it>
+      <pt>...pressione a barra de espaço para sacar</pt>
+      <ru>...и нажмите пробел, чтобы выполнить подачу</ru>
+      <tr/>
+    </string>
+    <string id="RETURN_SWIPE" index="49">
+      <en>Swipe in this direction to position the return</en>
+      <de>Wische in diese Richtung, um den Rückschlag zu positionieren</de>
+      <es>Desliza en esta dirección para dirigir la devolución</es>
+      <fr>Balayez l'écran dans cette direction pour positionner le renvoi</fr>
+      <it>Scorri in questa direzione per posizionare il rinvio</it>
+      <pt>Deslize nesta direção para posicionar o retorno</pt>
+      <ru>Проведите в этом направлении, чтобы отбить</ru>
+      <tr/>
+    </string>
+    <string id="RETURN_ARROWS" index="50">
+      <en>Use arrow keys to position the return</en>
+      <de>Positioniere den Rückschlag mit den Pfeiltasten</de>
+      <es>Usa las teclas de dirección para dirigir la devolución</es>
+      <fr>Utilisez les flèches directionnelles pour positionner le renvoi</fr>
+      <it>Usa i tasti freccia per posizionare il rinvio</it>
+      <pt>Use as teclas direcionais para posicionar o retorno</pt>
+      <ru>Используйте клавиши со стрелками для позиционирования отбития</ru>
+      <tr/>
+    </string>
+  </strings>
+</stringresources>
